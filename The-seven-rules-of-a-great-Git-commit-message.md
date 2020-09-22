@@ -178,5 +178,16 @@ Improve UX of RSS feed
 When there is no article. A message should be displayed telling
 the user that there are no items to import.
 ```
+You should include a link to the issue in the commit message:
+
+* Fix hotfixes
+* Implement new features
+* Close refactorings
+* Solve features improvement
+* Resolve bugfixes
+
+```markdown
+Feature: add-social-networks-signup
+```
 
 [1]: https://github.com/bitcoin/bitcoin/commit/eb0b56b19017ab5c16c745e6da39c53126924ed6
