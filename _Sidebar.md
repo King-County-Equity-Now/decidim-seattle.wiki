@@ -2,6 +2,7 @@ Development:
 * [Setup](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Setup)
 * [Running the tests](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Running-the-tests)
 * [Modifying Ruby engine functionality](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Modifying-Ruby-Engine-Functionality)
+* Tools
 
 Guidelines:
 * [Git](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Git) 
