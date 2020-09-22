@@ -1,4 +1,4 @@
-## Decidim Documentation and Administration Manual
+## 
 
 Documentation and administration manual for Decidim can be found from the
 following URLs:
