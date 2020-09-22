@@ -10,6 +10,7 @@ Guidelines:
 
 Deploy:
 * [Deploy](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Deploy)
+* [Staging Url](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Staging-Url)
 
 Future Work:
 * [Future Work](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Future-Work)
