@@ -1,5 +1,3 @@
-## 
-
 Documentation and administration manual for Decidim can be found from the
 following URLs:
 
