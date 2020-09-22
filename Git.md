@@ -1,1 +1,1 @@
-git 
+* [How to write a Git commit message](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/The-seven-rules-of-a-great-Git-commit-message)
