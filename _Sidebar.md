@@ -12,6 +12,7 @@ Guidelines:
 * [Trello](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Trello)
    * [How to refine](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/How-to-refine)
    * [Refined ticket template](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Refined-ticket-template)
+   * Refined bug template
 * Folder structure
 
 
