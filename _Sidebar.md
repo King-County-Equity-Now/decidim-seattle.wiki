@@ -8,6 +8,7 @@ Guidelines:
 * [Git](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Git) 
    * [How to write a Git commit message](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/The-seven-rules-of-a-great-Git-commit-message)
    * [Naming Branches](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Naming-branches)
+   * Pull Request (PR) template
 * [Trello](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Trello)
    * [How to refine](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/How-to-refine)
    * [Refined ticket template](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Refined-ticket-template)
