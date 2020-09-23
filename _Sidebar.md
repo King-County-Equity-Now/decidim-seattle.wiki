@@ -10,7 +10,7 @@ Guidelines:
    * [Naming Branches](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Naming-branches)
 * Trello
    * [How to refine](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/How-to-refine)
-   * Refined ticket template
+   * [Refined ticket template](https://github.com/King-County-Equity-Now/decidim-seattle/wiki/Refined-ticket-template)
 * Folder structure
 
 
